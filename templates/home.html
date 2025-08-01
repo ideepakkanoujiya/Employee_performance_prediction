@@ -3,13 +3,66 @@
 {% block title %}Home{% endblock %}
 
 {% block content %}
-<header>
-    <h1>Welcome to Employee Performance Analysis</h1>
-</header>
-<br>
-<br>
-<p><center>This application helps in analyzing employee performance based on various factors. An bussiness's success depends on its employees.Bussiness that realizes
-    the importance of employee performance analysis can make informed decisions about employee development, promotions, and other HR-related works.Productivity has a compounding effect at the
-    workplace, and it can be a key driver of business success.Hence anaysis of employee's performance in any organization is the need of the hour.</center></p>
-</center></p>
+<section class="hero-section">
+  <div class="overlay">
+    <div class="hero-content">
+      <h1>Welcome to <span class="highlight">Employee Performance Prediction</span></h1>
+      <p>
+        This application assists in analyzing employee performance based on multiple key factors.
+        The success of any business largely depends on the efficiency and effectiveness of its workforce.
+        Organizations that recognize the value of performance analysis can make informed decisions regarding
+        employee development, promotions, and other HR-related initiatives.
+        Improved productivity has a compounding impact across the workplace and serves as a crucial driver
+        of long-term business growth. Therefore, evaluating employee performance is not just beneficial—
+        it is essential for organizational success.
+      </p>
+    </div>
+  </div>
+</section>
 {% endblock %}
+
+
+<style>
+  body {
+    margin: 0;
+    padding: 0;
+    font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+    background-image: url("{{ url_for('static', filename='images/background.jpg') }}");
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    color: #ffffff;
+  }
+
+  .hero-section {
+    height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    text-align: center;
+  }
+
+  .overlay {
+    background-color: rgba(0, 0, 0, 0.6);
+    padding: 50px 30px;
+    border-radius: 15px;
+    max-width: 800px;
+    margin: 0 auto;
+    box-shadow: 0 8px 20px rgba(0, 0, 0, 0.4);
+  }
+
+  .hero-content h1 {
+    font-size: 2.8rem;
+    margin-bottom: 20px;
+  }
+
+  .hero-content p {
+    font-size: 1.1rem;
+    line-height: 1.6;
+  }
+
+  .highlight {
+    color: #ffd700;
+  }
+</style>
